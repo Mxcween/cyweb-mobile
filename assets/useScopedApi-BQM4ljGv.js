@@ -1,0 +1,2 @@
+import{$ as e,U as t}from"./_virtual_mf___mfe_internal__cyweb__loadShare___mf_0_emotion_mf_1_react__loadShare__.js-uDqbIrYZ.js";import{t as n}from"./scopedApi-GbtXiVLV.js";e();var r=e=>t(()=>n(e),[e]);export{r as useScopedApi};
+//# sourceMappingURL=useScopedApi-BQM4ljGv.js.map

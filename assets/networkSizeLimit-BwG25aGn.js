@@ -1,0 +1,2 @@
+var e=(e,t)=>{let{nodeCount:n,edgeCount:r,cx2FileSize:i}=e,a=i<t.maxNetworkFileSize;return n===void 0||r===void 0?a:r<=t.maxEdgeCountThreshold||n+r<t.maxNetworkElementsThreshold&&a};export{e as t};
+//# sourceMappingURL=networkSizeLimit-BwG25aGn.js.map

@@ -1,0 +1,2 @@
+import{d as e}from"./debug-CDM1I02m.js";var t=async t=>{let n=navigator.clipboard;if(n===void 0)return e.warn(`[copyToClipboard]: Clipboard API unavailable (not a secure context)`),!1;try{return await n.writeText(t),!0}catch(t){return e.warn(`[copyToClipboard]: Clipboard write refused`,t),!1}};export{t};
+//# sourceMappingURL=copyToClipboard-DZwV2bdO.js.map

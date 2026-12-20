@@ -1,0 +1,1 @@
+export{t as get,n as init}from"./assets/virtual_mf-REMOTE_ENTRY_ID___mfe_internal__cyweb__remoteEntry_js-5mXnNZyX.js";

@@ -1,0 +1,2 @@
+import{r as e}from"./debug-CDM1I02m.js";function t(e){try{let t=new URL(e);return t.protocol===`http:`||t.protocol===`https:`}catch{return!1}}var n=t=>{try{let e=new URL(t);return`${e.protocol}//${e.host}/`}catch(r){return e.error(`[${n.name}]:[${t}]: Invalid URL: ${r}`),``}};export{t as n,n as t};
+//# sourceMappingURL=urlUtil-BifbB5Mc.js.map

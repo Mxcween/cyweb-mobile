@@ -1,0 +1,2 @@
+var e=e=>{if(e==null)return``;let t=e.trim().replace(/\/+$/,``);return t===``||t===`/`?``:t.startsWith(`/`)?t:`/${t}`},t=(t,n,r,i)=>{let a=new URL(t);return a.pathname=`${e(n)}/0/networks`.replace(/\/{2,}/g,`/`),a.pathname+=`/${encodeURIComponent(r)}`,a.search=i,a.toString()};export{e as n,t};
+//# sourceMappingURL=shareUrl-CNJx_bEQ.js.map

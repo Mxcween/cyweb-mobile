@@ -1,0 +1,2 @@
+import{i as e}from"./debug-CDM1I02m.js";var t=[],n=e=>{t.push(e)},r=n=>{for(let r of t)try{r(n)}catch(t){e.warn(`[AppCleanupRegistry]: cleanup failed for ${n}:`,t)}};export{n,r as t};
+//# sourceMappingURL=AppCleanupRegistry-D675uTGA.js.map

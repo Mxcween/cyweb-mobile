@@ -1,0 +1,2 @@
+var e=`cyweb.boot.`,t=[],n=[],r=()=>typeof performance<`u`&&typeof performance.now==`function`,i=()=>r()?performance.now():0,a=n=>{if(!r()||t.some(e=>e.name===n))return;let i=performance.now();t.push({name:n,time:i});try{performance.mark(`${e}${n}`)}catch{}},o=(t,a,o=i(),s=`ok`)=>{if(r()){n.push({name:t,startTime:a,duration:o-a,status:s});try{performance.measure(`${e}${t}`,{start:a,end:o})}catch{}}},s=()=>[...t],c=()=>[...n];export{o as a,a as i,s as n,c as r,i as t};
+//# sourceMappingURL=bootMarks-CTjAu0dn.js.map

@@ -1,0 +1,2 @@
+import{s as e}from"./immer-Q0XjMama.js";var t=e(e=>({isOpen:!1,initialQuery:null,openDialog:t=>{e({isOpen:!0,initialQuery:t??null})},closeDialog:()=>{e({isOpen:!1,initialQuery:null})}}));export{t};
+//# sourceMappingURL=loadFromNdexDialogStore-DosByhHz.js.map

@@ -1,0 +1,2 @@
+import"./DataBuilderUtil-CCzsZMUb.js";var e=e=>{if(e.length<=1)return e[0];let t=new Set(e.map(e=>e.split(`-`)[0]));return t.size===1?Array.from(t)[0]:void 0},t={CHECKBOX:`checkbox`,RADIOBUTTON:`radiobutton`,SLIDER:`slider`},n={FILTER_ENABLED:`filterEnabled`,FILTER_FOR:`filterFor`,FILTER_BY:`filterBy`,FILTER_RANGE:`filterRange`};export{t as n,e as r,n as t};
+//# sourceMappingURL=FilterUrlParams-DRTrt_Wk.js.map

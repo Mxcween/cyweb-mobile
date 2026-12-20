@@ -1,0 +1,2 @@
+import{$ as e,O as t,R as n}from"./_virtual_mf___mfe_internal__cyweb__loadShare___mf_0_emotion_mf_1_react__loadShare__.js-uDqbIrYZ.js";e();var r=t({target:null,register:()=>()=>void 0,expanded:!1,setExpanded:()=>void 0}),i=()=>n(r);export{i as n,r as t};
+//# sourceMappingURL=DemoSlot-Bq6XChuO.js.map

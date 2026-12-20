@@ -1,0 +1,2 @@
+var e=e=>{if(typeof requestIdleCallback==`function`){let t=requestIdleCallback(e,{timeout:5e3});return()=>cancelIdleCallback(t)}let t=setTimeout(e,2e3);return()=>clearTimeout(t)},t=t=>e(()=>{t().catch(()=>void 0)});export{e as n,t};
+//# sourceMappingURL=idlePrefetch-zeAMgJbI.js.map

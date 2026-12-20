@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime-BCiCTKAo.js";var t=e(((e,t)=>{function n(e,t){for(var n=-1,r=e==null?0:e.length,i=Array(r);++n<r;)i[n]=t(e[n],n,e);return i}t.exports=n})),n=e(((e,t)=>{function n(e){return e}t.exports=n}));export{t as n,n as t};
+//# sourceMappingURL=identity-gm7N0kAP.js.map

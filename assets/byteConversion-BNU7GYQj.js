@@ -1,0 +1,2 @@
+function e(e,t=2){if(e===0)return`0 Bytes`;e<0&&(e=Math.abs(e));let n=1024,r=[`Bytes`,`KiB`,`MiB`,`GiB`,`TiB`,`PiB`,`EiB`,`ZiB`,`YiB`];if(e<1)return`${e.toFixed(t)} Bytes`;let i=Math.floor(Math.log(e)/Math.log(n)),a=Math.max(0,Math.min(i,r.length-1));return`${parseFloat((e/n**a).toFixed(t))} ${r[a]}`}export{e as t};
+//# sourceMappingURL=byteConversion-BNU7GYQj.js.map

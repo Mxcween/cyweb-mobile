@@ -1,0 +1,2 @@
+var e={Text:`text`,DropDown:`dropDown`,Radio:`radio`,CheckBox:`checkBox`,NodeColumn:`nodeColumn`,EdgeColumn:`edgeColumn`,NdexUuid:`ndexUUID`,AccessToken:`accessToken`},t={String:`string`,Number:`number`,Digits:`digits`};export{e as n,t};
+//# sourceMappingURL=ValidationType-DG_9EG1r.js.map

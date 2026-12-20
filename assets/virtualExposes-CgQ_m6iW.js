@@ -1,0 +1,1 @@
+export{t as default}from"./virtual_mf-exposes___mfe_internal__cyweb__remoteEntry_js-G826GLZZ.js";

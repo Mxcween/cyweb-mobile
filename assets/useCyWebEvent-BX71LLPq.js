@@ -1,0 +1,2 @@
+import{$ as e,B as t,G as n,H as r}from"./_virtual_mf___mfe_internal__cyweb__loadShare___mf_0_emotion_mf_1_react__loadShare__.js-uDqbIrYZ.js";e();function i(e,i){let a=n(i);r(()=>{a.current=i},[i]),t(()=>{let t=e=>{a.current(e.detail)};return window.addEventListener(e,t),()=>{window.removeEventListener(e,t)}},[e])}export{i as useCyWebEvent};
+//# sourceMappingURL=useCyWebEvent-BX71LLPq.js.map

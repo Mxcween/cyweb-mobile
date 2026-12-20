@@ -1,0 +1,2 @@
+import{a as e,t}from"./rolldown-runtime-BCiCTKAo.js";import{An as n,Rn as r,zn as i}from"./_virtual_mf___mfe_internal__cyweb__loadShare___mf_0_mui_mf_1_material__loadShare__.js-C-MnfHBd.js";import{t as a}from"./createSvgIcon-D6JPWL6E.js";var o=t((t=>{var o=n();Object.defineProperty(t,"__esModule",{value:!0}),t.default=void 0;var s=o(a()),c=(i(),e(r));t.default=(0,s.default)((0,c.jsx)(`path`,{d:`M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z`}),`Check`)}));export{o as t};
+//# sourceMappingURL=Check-4W1GtmDp.js.map

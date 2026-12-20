@@ -1,0 +1,2 @@
+import{a as e,t}from"./rolldown-runtime-BCiCTKAo.js";import{Cn as n,Sn as r}from"./_virtual_mf___mfe_internal__cyweb__loadShare___mf_0_mui_mf_1_material__loadShare__.js-C-MnfHBd.js";var i=t((t=>{Object.defineProperty(t,"__esModule",{value:!0}),Object.defineProperty(t,"default",{enumerable:!0,get:function(){return i.createSvgIcon}});var i=(r(),e(n))}));export{i as t};
+//# sourceMappingURL=createSvgIcon-D6JPWL6E.js.map

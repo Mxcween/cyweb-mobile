@@ -1,0 +1,2 @@
+function e(e){return e.replace(/[.*+?^${}()|[\]\\]/g,`\\$&`)}function t(t,n){let r=t instanceof Set?Array.from(t):t,i=n.replace(/_(\d+)$/,``)||n,a=r.includes(n),o=0,s=RegExp(`^${e(i)}_(\\d+)$`);for(let e of r){let t=e.match(s);if(t){let e=parseInt(t[1],10);o=Math.max(o,e)}}if(a||o>0){let e=o+1,t=`${i}_${e}`;for(;r.includes(t);)e++,t=`${i}_${e}`;return t}return n}export{t};
+//# sourceMappingURL=generateUniqueName-BmO4Bol4.js.map

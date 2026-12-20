@@ -1,0 +1,2 @@
+import{s as e,t}from"./immer-Q0XjMama.js";var n=e(t(e=>({validationResults:{},setValidationResult:(t,n)=>{e(e=>{e.validationResults[t]=n})},deleteValidationResult:t=>{e(e=>{delete e.validationResults[t]})},deleteAllValidationResults:()=>{e(e=>{e.validationResults={}})}})));export{n as t};
+//# sourceMappingURL=HcxValidatorStore-BlUv_hev.js.map

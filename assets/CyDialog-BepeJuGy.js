@@ -1,0 +1,2 @@
+import{In as e,Mn as t,en as n,zn as r}from"./_virtual_mf___mfe_internal__cyweb__loadShare___mf_0_mui_mf_1_material__loadShare__.js-C-MnfHBd.js";r();var i=r=>{let{children:i,onDismiss:a,...o}=r,s=t(`(max-width: 599.98px)`);return e(n,{fullScreen:s,...o,onClose:a===void 0?void 0:()=>a(),disableEscapeKeyDown:a===void 0,children:i})};export{i as t};
+//# sourceMappingURL=CyDialog-BepeJuGy.js.map

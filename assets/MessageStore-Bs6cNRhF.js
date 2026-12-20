@@ -1,0 +1,2 @@
+import{s as e,t}from"./immer-Q0XjMama.js";var n=e(t(e=>({messages:[],addMessage:t=>{e(e=>{e.messages.push(t)})},resetMessages:()=>{e(e=>{e.messages=[]})}})));export{n as t};
+//# sourceMappingURL=MessageStore-Bs6cNRhF.js.map

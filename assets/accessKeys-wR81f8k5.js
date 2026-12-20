@@ -1,0 +1,2 @@
+var e=new Map,t=`accesskey`,n=e=>{try{return decodeURIComponent(e).replace(/\//g,`%2F`)}catch{return e}},r=e=>{let t=e.replace(/\/$/,``).split(`/`);if(t.length<3)return;let r=n(t[t.length-2]).toLowerCase(),i=t[t.length-1];if(!(r!==`networks`&&r!==`embed`||i===``))return i},i=(t,n)=>{e.set(t,n)},a=(e,n)=>{let a=r(e),o=new URLSearchParams(n).get(t);if(a!==void 0&&o)try{i(decodeURIComponent(a),o)}catch{}},o=t=>e.get(t);export{o as n,a as r,t};
+//# sourceMappingURL=accessKeys-wR81f8k5.js.map

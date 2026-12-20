@@ -1,0 +1,2 @@
+import{u as e}from"./debug-CDM1I02m.js";import{wt as t}from"./db-DH3-zW9H.js";import{t as n}from"./UndoStore-Dvyl-9-m.js";var r=r=>{let i={undoStack:[],redoStack:[]};n.getState().addStack(r,i),t(r,i).catch(t=>{e.error(`[clearUndoHistory]: Failed to persist the cleared undo stack of ${r}`,t)})};export{r as t};
+//# sourceMappingURL=clearUndoHistory-BpTlo-r7.js.map
